@@ -1,0 +1,41 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>藏拍 · 米卡 04</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10181b;color:#f0f4ee;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(94%,680px);margin:5vh auto;padding:10px}header,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+small{color:#a1c6b7;letter-spacing:.08em}h1{font-size:2.1rem;margin:.3em 0}h1 span{font-size:1.05rem;font-weight:400;color:#b4c0c3}p{color:#cbd5d7;margin:12px 0 20px}
+canvas{width:100%;height:auto;image-rendering:pixelated;display:block}
+section{border:1px solid #405259;border-radius:20px;padding:5%;background:#030a10;margin:20px 0}
+button{font:inherit;font-weight:600;border:1px solid #415a5b;border-radius:9px;background:#1a2a2e;color:white;padding:10px 15px;cursor:pointer}
+button:hover,button:focus{border-color:#a3edcc}button:first-child{background:#a3edcc;color:#0a2a24}
+#note{min-height:3.3em;color:#a3edcc}footer{color:#aabbbb;font-size:14px;border-top:1px solid #32464a;padding-top:15px}
+</style>
+<main><header><small>AI MIKA　/　04</small><small>OLED　128 × 64　·　模拟数据</small></header>
+<h1>藏拍　<span>不看节拍，还能跟准吗？</span></h1>
+<p>先看屏幕依次闪 4 下。第 4 下亮起后再等一拍，凭记忆按 8 次中键。默认速度下，每拍相隔 0.6 秒。</p>
+<section><canvas width="128" height="64" aria-label="固件屏幕像素预览"></canvas></section>
+<nav><button onclick="play()">演示一轮</button><button onclick="see(0)">首页</button><button onclick="see(6)">示例成绩</button><button onclick="move(-1)">上拍</button><button onclick="move(1)">下拍</button></nav>
+<p id="note"></p><footer>屏幕来自固件离线运行。演示回放固定样例，网页不采集按键。柱子向上表示抢拍，向下表示慢拍，X 表示漏拍。用上拍、下拍查看每次偏差。</footer></main>
+<script>
+const data=atob('@FRAMES@'),ctx=document.querySelector('canvas').getContext('2d'),note=document.querySelector('#note');
+const info=['提前 40 毫秒','慢 10 毫秒','提前 80 毫秒','慢 50 毫秒','漏拍','慢 110 毫秒','慢 130 毫秒','慢 170 毫秒'];
+let page=0,run=0;
+function render(n){
+ page=n;ctx.fillStyle='#030a10';ctx.fillRect(0,0,128,64);ctx.fillStyle='#c1edff';
+ for(let y=0;y<64;y++)for(let x=0;x<128;x++)if(data.charCodeAt(n*1024+128*(y>>3)+x)&(1<<(y%8)))ctx.fillRect(x,y,1,1);
+ note.textContent=n===0?'实板可左右拨动选择速度，中键开始，AN3 返回。':n===6?'命中 4 拍，漏 1 拍，多按 1 次。已记录的 7 拍平均绝对偏差为 84 毫秒。':n>=7?'第 '+(n-6)+' 拍 · '+info[n-7]:'先记住间隔，等第 4 个方块亮过后接拍。';
+}
+function see(n){cancelAnimationFrame(run);render(n)}
+function move(d){see(page<7?(d<0?14:7):7+(page-7+d+8)%8)}
+function play(){
+ see(1);const start=performance.now();
+ function frame(now){const t=now-start-500;
+ if(t>=6907){render(6);return}
+ const n=t>=0&&t<2400&&t%600<110?2+Math.floor(t/600):1;
+ if(page!==n)render(n);
+ if(t>=1910)note.textContent='盲拍阶段，屏幕保持不动。';
+ run=requestAnimationFrame(frame)}
+ run=requestAnimationFrame(frame);
+}
+render(0);
+</script></html>
