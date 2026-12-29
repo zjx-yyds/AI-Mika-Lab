@@ -1,0 +1,294 @@
+[
+  {
+    "level": 1,
+    "entries": 9,
+    "pushes": 2,
+    "steps": 3,
+    "path": "RRR",
+    "features": [],
+    "turns": 1,
+    "states": 21
+  },
+  {
+    "level": 2,
+    "entries": 26,
+    "pushes": 4,
+    "steps": 18,
+    "path": "DDDLDLUUUDDLLUUURR",
+    "features": [],
+    "turns": 2,
+    "states": 40
+  },
+  {
+    "level": 3,
+    "entries": 226,
+    "pushes": 6,
+    "steps": 33,
+    "path": "UULULLLULLLLDRRURDRDDDRRUDRRUULLL",
+    "features": [],
+    "turns": 4,
+    "states": 497
+  },
+  {
+    "level": 4,
+    "entries": 298,
+    "pushes": 7,
+    "steps": 24,
+    "path": "DRDRDRRUULDLDLLULDURRRRD",
+    "features": [],
+    "turns": 5,
+    "states": 780
+  },
+  {
+    "level": 5,
+    "entries": 165,
+    "pushes": 8,
+    "steps": 34,
+    "path": "DLDDLLLLULURRRLDDLDDRRUDRRUULLLULD",
+    "features": [],
+    "turns": 5,
+    "states": 529
+  },
+  {
+    "level": 6,
+    "entries": 478,
+    "pushes": 8,
+    "steps": 36,
+    "path": "LDLDDLUURULDLLDDRDRRUULDLDDLLURRRURD",
+    "features": [],
+    "turns": 7,
+    "states": 850
+  },
+  {
+    "level": 7,
+    "entries": 19,
+    "pushes": 5,
+    "steps": 15,
+    "path": "DLLLULLDDRUURUL",
+    "features": [
+      "ice"
+    ],
+    "turns": 3,
+    "states": 27
+  },
+  {
+    "level": 8,
+    "entries": 207,
+    "pushes": 7,
+    "steps": 27,
+    "path": "DDDRRULDLURULLLDDDDRRURULLL",
+    "features": [
+      "ice"
+    ],
+    "turns": 5,
+    "states": 505
+  },
+  {
+    "level": 9,
+    "entries": 377,
+    "pushes": 8,
+    "steps": 22,
+    "path": "LLDLDRUURRDDDRRLLLDRRR",
+    "features": [
+      "ice"
+    ],
+    "turns": 3,
+    "states": 703
+  },
+  {
+    "level": 10,
+    "entries": 341,
+    "pushes": 7,
+    "steps": 22,
+    "path": "DRULUURDDRDULLDRRURDLD",
+    "features": [
+      "ice"
+    ],
+    "turns": 4,
+    "states": 700
+  },
+  {
+    "level": 11,
+    "entries": 135,
+    "pushes": 7,
+    "steps": 24,
+    "path": "UULLLLDDDDRRRULURDRUULUR",
+    "features": [
+      "ice"
+    ],
+    "turns": 5,
+    "states": 392
+  },
+  {
+    "level": 12,
+    "entries": 142,
+    "pushes": 10,
+    "steps": 33,
+    "path": "DDLLDLLDDLLUUDDRRRRRUURULDLDRDLLL",
+    "features": [
+      "ice"
+    ],
+    "turns": 5,
+    "states": 832
+  },
+  {
+    "level": 13,
+    "entries": 19,
+    "pushes": 6,
+    "steps": 29,
+    "path": "LUUULRDDDRRRUUDDLLLUUURRRRDRU",
+    "features": [
+      "portal"
+    ],
+    "turns": 4,
+    "states": 32
+  },
+  {
+    "level": 14,
+    "entries": 247,
+    "pushes": 4,
+    "steps": 22,
+    "path": "LLULDLDDRRUURRDULLDDRR",
+    "features": [
+      "portal"
+    ],
+    "turns": 4,
+    "states": 701
+  },
+  {
+    "level": 15,
+    "entries": 141,
+    "pushes": 8,
+    "steps": 49,
+    "path": "LDDDDRRUUDDLLLLLUUUURRDRDRLDLDDRRURUUDDLLRRUULLDD",
+    "features": [
+      "portal"
+    ],
+    "turns": 6,
+    "states": 253
+  },
+  {
+    "level": 16,
+    "entries": 204,
+    "pushes": 5,
+    "steps": 18,
+    "path": "RRRDLDRDLLDLUUDRRU",
+    "features": [
+      "portal"
+    ],
+    "turns": 3,
+    "states": 495
+  },
+  {
+    "level": 17,
+    "entries": 293,
+    "pushes": 6,
+    "steps": 33,
+    "path": "RRRRRUURDDRDLULDLLLLLLDRUURRRRRDL",
+    "features": [
+      "ice",
+      "portal"
+    ],
+    "turns": 5,
+    "states": 661
+  },
+  {
+    "level": 18,
+    "entries": 99,
+    "pushes": 7,
+    "steps": 48,
+    "path": "RRUUDDLDLLLLLULUURRURDUULDDLLDDRULURDDDRRRRUULLU",
+    "features": [
+      "ice",
+      "portal"
+    ],
+    "turns": 6,
+    "states": 595
+  },
+  {
+    "level": 19,
+    "entries": 90,
+    "pushes": 7,
+    "steps": 27,
+    "path": "LLLDDRDRUUULURDRRRRDDDRULUR",
+    "features": [
+      "gate",
+      "switch"
+    ],
+    "turns": 5,
+    "states": 129
+  },
+  {
+    "level": 20,
+    "entries": 29,
+    "pushes": 5,
+    "steps": 21,
+    "path": "DRDDLUUUULURDDDDRRRUR",
+    "features": [
+      "gate",
+      "ice",
+      "switch"
+    ],
+    "turns": 2,
+    "states": 42
+  },
+  {
+    "level": 21,
+    "entries": 21,
+    "pushes": 7,
+    "steps": 30,
+    "path": "DDRRDLDRRURDUULLLDRRRRRUURDRDL",
+    "features": [
+      "gate",
+      "portal",
+      "switch"
+    ],
+    "turns": 6,
+    "states": 32
+  },
+  {
+    "level": 22,
+    "entries": 19,
+    "pushes": 6,
+    "steps": 33,
+    "path": "DDLLLULURDDRRRDDUURRDRRDDLUUUURUL",
+    "features": [
+      "gate",
+      "ice",
+      "portal",
+      "switch"
+    ],
+    "turns": 5,
+    "states": 24
+  },
+  {
+    "level": 23,
+    "entries": 15,
+    "pushes": 4,
+    "steps": 21,
+    "path": "DLLLDULURDDDRRRRRRRUL",
+    "features": [
+      "gate",
+      "ice",
+      "portal",
+      "switch"
+    ],
+    "turns": 4,
+    "states": 33
+  },
+  {
+    "level": 24,
+    "entries": 50,
+    "pushes": 7,
+    "steps": 57,
+    "path": "LUUULUURDDDDLLDRURUURRDDDLLRRUUUULLLDRURRDRRURDLDDRRULDLU",
+    "features": [
+      "gate",
+      "ice",
+      "portal",
+      "switch"
+    ],
+    "turns": 7,
+    "states": 97
+  }
+]
