@@ -2,7 +2,7 @@
 
 **一块米卡，八个实板项目。** 从温湿度记录到体感赛车，点开卡片看源码、实拍和复测方法。
 
-[复现指南](docs/BUILD.md) · [固件校验值](docs/firmware.json) · [运行检查](check.py) · [实战营资料](https://www.eepw.com.cn/event/action/weixin_semi/index.html)
+[第一次烧录（32 步图文）](docs/flash/) · [复现指南](docs/BUILD.md) · [固件校验值](docs/firmware.json) · [运行检查](check.py) · [实战营资料](https://www.eepw.com.cn/event/action/weixin_semi/index.html)
 
 ## 新作试玩
 
